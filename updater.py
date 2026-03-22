@@ -431,8 +431,8 @@ def get_github_releases(repo):
     
     # Determine tag prefix based on Blender version
     tag_prefix = ""
-    if bpy.app.version >= (5, 0) and bpy.app.version < (5, 1):
-        tag_prefix = "5.0."
+    if bpy.app.version >= (5, 1) and bpy.app.version < (5, 2):
+        tag_prefix = "5.1."
 
     for version in data:
         full_tag = version.get('tag_name')
